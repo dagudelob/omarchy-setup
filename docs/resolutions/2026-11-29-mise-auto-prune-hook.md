@@ -26,10 +26,12 @@ The Linux root partition (`/`, 96 GB) reached 92% usage (8 GB free). Investigati
    fi
    ```
 3. Executed the hook immediately to prune all 67 unused `mise` tool versions and clear the download cache.
+4. Updated `~/.config/git/config` credential helpers for GitHub/Gist from the hardcoded old `gh@2.102.0` binary path to the stable shim `!/home/dagudelo/.local/share/mise/shims/gh auth git-credential` so future `mise prune` runs never break `git push`.
 
 ## 4. Modified Files
 - `/home/dagudelo/.config/omarchy/hooks/post-update.d/prune-mise.hook`
 - `/home/dagudelo/Code/omarchy-setup/config/omarchy/hooks/post-update.d/prune-mise.hook`
+- `/home/dagudelo/.config/git/config`
 
 ## 5. Validation
 - Ran `~/.config/omarchy/hooks/post-update.d/prune-mise.hook`: removed **67 unused tool versions** in 1.3s and cleared `mise` cache.
