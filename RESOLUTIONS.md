@@ -62,3 +62,4 @@ Organized registry of resolved issues and implemented features, with their corre
 | 2026-11-27 | `fix` | Configure AltGr + Space for push-to-talk dictation on US-intl layout | [fix/altgr-space-dictation-push-to-talk](https://github.com/dagudelob/omarchy-setup/tree/fix/altgr-space-dictation-push-to-talk) |
 | 2026-11-27 | `feature` | Configure Superwhisper Only (Remove Voxtype) and Restrict Shortcut to AltGr + Space | [feature/superwhisper-only-altgr-space](https://github.com/dagudelob/omarchy-setup/tree/feature/superwhisper-only-altgr-space) |
 | 2026-11-28 | `fix` | Limine Single Omarchy Entry and 10s Auto-Boot with Post-Hook | [fix/limine-single-entry-10s-autoboot](https://github.com/dagudelob/omarchy-setup/tree/fix/limine-single-entry-10s-autoboot) |
+| 2026-11-29 | `feature` | Auto-prune old mise versions on omarchy update | [feature/mise-auto-prune-hook](https://github.com/dagudelob/omarchy-setup/tree/feature/mise-auto-prune-hook) |
