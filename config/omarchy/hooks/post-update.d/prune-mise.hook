@@ -1,0 +1,8 @@
+#!/bin/bash
+
+# Clean up old unused mise tool versions and download cache during `omarchy update`
+if command -v mise >/dev/null 2>&1; then
+  echo -e "\e[32m\nPrune old mise tool versions\e[0m"
+  mise prune --tools --yes || true
+  mise cache clear || true
+fi
