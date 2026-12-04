@@ -63,3 +63,4 @@ Organized registry of resolved issues and implemented features, with their corre
 | 2026-11-27 | `feature` | Configure Superwhisper Only (Remove Voxtype) and Restrict Shortcut to AltGr + Space | [feature/superwhisper-only-altgr-space](https://github.com/dagudelob/omarchy-setup/tree/feature/superwhisper-only-altgr-space) |
 | 2026-11-28 | `fix` | Limine Single Omarchy Entry and 10s Auto-Boot with Post-Hook | [fix/limine-single-entry-10s-autoboot](https://github.com/dagudelob/omarchy-setup/tree/fix/limine-single-entry-10s-autoboot) |
 | 2026-11-29 | `feature` | Auto-prune old mise versions on omarchy update | [feature/mise-auto-prune-hook](https://github.com/dagudelob/omarchy-setup/tree/feature/mise-auto-prune-hook) |
+| 2026-12-04 | `fix` | Fix AUR `antigravity-ide` 2.9.0-1 `openssl-3` dependency error during `omarchy update` | [fix/aur-antigravity-ide-openssl3](https://github.com/dagudelob/omarchy-setup/tree/fix/aur-antigravity-ide-openssl3) |
