@@ -64,3 +64,4 @@ Organized registry of resolved issues and implemented features, with their corre
 | 2026-11-28 | `fix` | Limine Single Omarchy Entry and 10s Auto-Boot with Post-Hook | [fix/limine-single-entry-10s-autoboot](https://github.com/dagudelob/omarchy-setup/tree/fix/limine-single-entry-10s-autoboot) |
 | 2026-11-29 | `feature` | Auto-prune old mise versions on omarchy update | [feature/mise-auto-prune-hook](https://github.com/dagudelob/omarchy-setup/tree/feature/mise-auto-prune-hook) |
 | 2026-12-04 | `fix` | Fix AUR `antigravity-ide` 2.9.0-1 `openssl-3` dependency error during `omarchy update` | [fix/aur-antigravity-ide-openssl3](https://github.com/dagudelob/omarchy-setup/tree/fix/aur-antigravity-ide-openssl3) |
+| 2026-12-04 | `feature` | Shake-to-Find Cursor (macOS-style) in Hyprland | [feature/shake-to-grow-cursor](https://github.com/dagudelob/omarchy-setup/tree/feature/shake-to-grow-cursor) |
